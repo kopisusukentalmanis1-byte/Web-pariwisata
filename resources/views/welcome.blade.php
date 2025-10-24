@@ -871,14 +871,18 @@
                     Kirim Pesan
                 </button>
             </form>
-            <div class="flex flex-col justify-center
-            text-left space-y-5 bg-white rounded-3xl shadow-xl p-8" data-animate-on-scroll>
+            <div class="flex flex-col justify-center text-left space-y-5 bg-white rounded-3xl shadow-xl p-8">
                 <h4 class="text-2xl font-bold text-amber-700 mb-2">Kontak Langsung</h4>
                 <p><strong>Email:</strong> JagadhitaBali@gmail.com</p>
                 <p><strong>Telepon:</strong> +62 812-3456-7890</p>
                 <p><strong>Alamat:</strong> F5R9+2G Peken, Kabupaten Tabanan, Bali</p>
-                <iframe class="w-full h-60 rounded-2xl shadow-md" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.891127899263!2d115.1... [Lanjutkan hingga baris 1169]"
-                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                <iframe 
+                    class="w-full h-60 rounded-2xl shadow-md"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.891127899263!2d115.16629847410607!3d-8.509950991532067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd23b273f172f2f%3A0xfbc06d87df198447!2sKeras%20Organizer!5e0!3m2!1sid!2sid!4v1761272013868!5m2!1sid!2sid"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
             </div>
         </div>
     </section>
